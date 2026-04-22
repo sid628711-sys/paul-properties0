@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Paul Properties | Siddhartha Shekhar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#C9A227;
+  --rose:#B76E79;
+  --bg:#fdfaf7;
+  --text:#2b2b2b;
+  --muted:#777;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter';}
+body{background:var(--bg);color:var(--text);scroll-behavior:smooth;}
+
+/* NAV */
+nav{
+position:sticky;top:0;
+display:flex;justify-content:space-between;align-items:center;
+padding:18px 60px;
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(10px);
+z-index:999;
+border-bottom:1px solid rgba(0,0,0,0.05);
+}
+.brand{display:flex;gap:10px;align-items:center;}
+.brand h2{font-family:'Playfair Display';color:var(--rose);}
+.identity{font-size:12px;color:var(--muted);text-decoration:none;}
+nav a{margin-left:18px;text-decoration:none;color:var(--text);}
+
+/* HERO */
+.hero{padding:120px 60px;}
+.hero h1{font-size:60px;font-family:'Playfair Display';color:var(--rose);}
+.hero p{margin-top:10px;color:var(--muted);max-width:600px;}
+
+/* SECTION */
+.section{padding:80px 60px;}
+.section h2{font-family:'Playfair Display';color:var(--rose);margin-bottom:20px;}
+.section p{max-width:700px;color:var(--muted);line-height:1.6;}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px;}
+
+/* GLASS CARD */
+.card{
+padding:20px;border-radius:16px;
+background:rgba(255,255,255,0.6);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.5);
+transition:.3s;
+}
+.card:hover{transform:translateY(-6px);}
+
+/* STATS */
+.stats{display:flex;gap:30px;margin-top:30px;}
+.stat h3{color:var(--rose);font-size:28px;}
+.stat p{font-size:13px;color:var(--muted);}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 22px;
+background:linear-gradient(135deg,var(--rose),var(--gold));
+color:white;border-radius:8px;text-decoration:none;
+}
+
+/* LISTINGS */
+.tag{font-size:12px;background:#f2dfe3;padding:5px 10px;border-radius:20px;}
+.rented{background:#b22222;color:white;padding:4px 10px;border-radius:20px;font-size:12px;}
+.price{color:var(--rose);font-weight:600;margin-top:6px;}
+
+/* FOOTER */
+footer{
+padding:40px;text-align:center;
+background:rgba(255,255,255,0.7);
+border-top:1px solid rgba(0,0,0,0.05);
+}
+
+.links a{
+margin:0 10px;
+text-decoration:none;
+color:var(--rose);
+font-size:14px;
+}
+
+@media(max-width:768px){
+.hero{padding:80px 20px;}
+.section{padding:60px 20px;}
+nav{padding:15px 20px;}
+.hero h1{font-size:38px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="brand">
+<h2>Paul Properties</h2>
+<a href="https://sid628711-sys.github.io/Portfolio-/" target="_blank" class="identity">
+by Siddhartha Shekhar
+</a>
+</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#listings">Listings</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1>Premium Rental Marketplace</h1>
+<p>Curated property listings managed directly by owner. Transparent, reliable, and focused on real value.</p>
+<a href="#listings" class="btn">Explore Listings</a>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<h2>About</h2>
+<p>
+This platform is built and managed by Siddhartha Shekhar, focusing on direct-owner rental transparency. 
+The goal is to simplify property discovery while maintaining trust and clarity in every listing.
+</p>
+
+<div class="stats">
+<div class="stat">
+<h3>10+</h3>
+<p>Properties Managed</p>
+</div>
+<div class="stat">
+<h3>100%</h3>
+<p>Direct Owner Listings</p>
+</div>
+<div class="stat">
+<h3>0%</h3>
+<p>Broker Fees</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+<h2>Services</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Property Listing</h3>
+<p>Direct listing of rental spaces without third-party involvement.</p>
+</div>
+
+<div class="card">
+<h3>Tenant Matching</h3>
+<p>Helping match tenants with suitable spaces quickly.</p>
+</div>
+
+<div class="card">
+<h3>Transparent Pricing</h3>
+<p>No hidden charges, clear monthly rental structure.</p>
+</div>
+
+</div>
+</section>
+
+<!-- LISTINGS -->
+<section class="section" id="listings">
+<h2>Listings</h2>
+
+<div class="grid">
+
+<div class="card">
+<span class="tag">3BHK • Dimna Road</span>
+<h3>Spacious Family Apartment</h3>
+<p class="rented">RENTED</p>
+<p class="price">₹15,000</p>
+</div>
+
+<div class="card">
+<span class="tag">2BHK • Sakchi</span>
+<h3>Modern Apartment</h3>
+<p class="rented">RENTED</p>
+<p class="price">₹12,000</p>
+</div>
+
+<div class="card">
+<span class="tag">1BHK • Dimna Road</span>
+<h3>Budget Studio</h3>
+<p class="rented">RENTED</p>
+<p class="price">₹8,000</p>
+</div>
+
+<div class="card">
+<span class="tag">Shop • Market</span>
+<h3>Commercial Space</h3>
+<p class="rented">RENTED</p>
+<p class="price">₹15,000</p>
+</div>
+
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section">
+<h2>Client Feedback</h2>
+
+<div class="grid">
+<div class="card">
+<p>"Smooth process and transparent dealing."</p>
+</div>
+<div class="card">
+<p>"No broker hassle. Direct and easy."</p>
+</div>
+<div class="card">
+<p>"Clear pricing and quick response."</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+<h2>Contact</h2>
+<p>📞 6287113334</p>
+
+<a href="https://wa.me/916287113334" class="btn">Chat on WhatsApp</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>Paul Properties • Jamshedpur</p>
+
+<div class="links">
+<a href="https://sid628711-sys.github.io/Portfolio-/" target="_blank">Portfolio</a>
+<a href="https://instagram.com/velvet.abysss" target="_blank">Instagram</a>
+<a href="https://www.linkedin.com/in/siddhartha-shekhar-52a614313" target="_blank">LinkedIn</a>
+</div>
+
+<p style="margin-top:10px;font-size:13px;">
+Managed by Siddhartha Shekhar
+</p>
+
+</footer>
+
+</body>
+</html>
